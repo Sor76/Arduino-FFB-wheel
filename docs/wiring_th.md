@@ -109,8 +109,7 @@ title: ขั้นตอนต่อสาย fw-v250dwk
 
 > **ℹ️ หมายเหตุ:** บน Leonardo ขา SDA/SCL ของบอร์ดคือพินเดียวกับ D2/D3 (แผนผังของเฟิร์มแวร์ต้นทางใช้พิน 2 และ 3)
 
-![ต่อสาย AS5600 เข้ากับ shield](images/a1-as5600-wiring.jpg)
-![ระยะและตำแหน่งแม่เหล็ก](images/a1-magnet-gap.jpg)
+<a href="images/a1-as5600-wiring.jpg"><img src="images/a1-as5600-wiring.jpg" alt="ต่อสาย AS5600 เข้ากับ shield" width="720"></a>![ระยะและตำแหน่งแม่เหล็ก](images/a1-magnet-gap.jpg)
 
 <a id="a2"></a>
 
