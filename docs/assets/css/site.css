@@ -80,6 +80,12 @@ h1, h2, h3, a[id] { scroll-margin-top: 1rem; }
   border-radius: 6px; cursor: zoom-in;
 }
 .content a > img { cursor: pointer; }
+.content figure { margin: 1.25rem 0; }
+.content figure img { margin: 0 auto; }
+.content figcaption { margin-top: .5rem; color: var(--muted); font-size: .9rem; text-align: center; }
+.content .image-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; margin: 1.25rem 0; }
+.content .image-row figure { flex: 1 1 300px; min-width: 0; margin: 0; }
+.content .image-row img { width: 100%; }
 
 /* กล่องหมายเหตุ/คำเตือน (blockquote) */
 .content blockquote {
