@@ -28,8 +28,9 @@ title: สอนทำพวงมาลัย FFB ขนาดเล็ก (fw-
 
 ## วิดีโอสอน
 
-<a class="video-card" href="https://youtu.be/NNw6jgSL-3Q?t=72" target="_blank" rel="noopener">
-  <img src="https://img.youtube.com/vi/NNw6jgSL-3Q/hqdefault.jpg" alt="ภาพตัวอย่างวิดีโอสอนทำพวงมาลัย FFB">
+<a class="video-card" href="https://youtu.be/Rf0UCAZPehI" target="_blank" rel="noopener">
+  <img src="https://img.youtube.com/vi/Rf0UCAZPehI/hqdefault.jpg
+  " alt="ภาพตัวอย่างวิดีโอสอนทำพวงมาลัย FFB">
   <span class="play" aria-hidden="true">▶</span>
 </a>
 
